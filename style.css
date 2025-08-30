@@ -13,7 +13,7 @@ body {
 
 #hero {
     height: 652px;
-    background-image: linear-gradient(180.00deg, rgba(9.197244644165039, 8.92899227142334, 8.92899227142334, 1), rgba(16, 16, 16, 0) 200%), url(../images/chef4.jpg);
+    background-image: linear-gradient(180.00deg, rgba(9.197244644165039, 8.92899227142334, 8.92899227142334, 1), rgba(16, 16, 16, 0) 200%), url(images/chef4.jpg);
     color: white;
     background-size: cover;
     background-position: center;
@@ -232,7 +232,7 @@ body {
 }
 
 #social #about-us {
-    background-image: url(../images/social-bg.jpg);
+    background-image: url(images/social-bg.jpg);
     background-size: cover;
     height: 476px;
     width: 100%;
